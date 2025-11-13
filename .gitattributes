@@ -1,0 +1,70 @@
+# -----------------------------------------------------------------------------
+# Text normalization
+# -----------------------------------------------------------------------------
+# Always use LF line endings (for Linux/macOS and CI/CD)
+* text=auto eol=lf
+
+# -----------------------------------------------------------------------------
+# Python source files
+# -----------------------------------------------------------------------------
+*.py text diff=python
+*.pyw text diff=python
+*.pyi text diff=python
+
+# -----------------------------------------------------------------------------
+# Configuration and documentation files
+# -----------------------------------------------------------------------------
+*.toml text
+*.yaml text
+*.yml text
+*.json text
+*.md text
+*.rst text
+*.ini text
+*.cfg text
+
+# -----------------------------------------------------------------------------
+# Shell and batch scripts
+# -----------------------------------------------------------------------------
+*.sh text eol=lf
+*.bash text eol=lf
+*.bat text eol=crlf
+
+# -----------------------------------------------------------------------------
+# Binary and generated files (avoid diffs)
+# -----------------------------------------------------------------------------
+*.pkl binary
+*.bin binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.tgz binary
+*.p12 binary
+*.pfx binary
+*.pem binary
+*.key binary
+*.crt binary
+
+# -----------------------------------------------------------------------------
+# Images and reports
+# -----------------------------------------------------------------------------
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.svg binary
+
+# -----------------------------------------------------------------------------
+# Security and compliance
+# -----------------------------------------------------------------------------
+# These files contain sensitive data or test artifacts; mark them as binary
+audit_logs/* binary
+quarantine/* binary
+redteam_results/* binary
+
+# -----------------------------------------------------------------------------
+# Docs and notebooks (text diff allowed)
+# -----------------------------------------------------------------------------
+*.txt text
+*.ipynb text

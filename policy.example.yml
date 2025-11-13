@@ -1,0 +1,20 @@
+dlp_patterns:
+- \\bpassword\\b
+- \\bsecret\\b
+- api[_-]?key
+- \\bssn\\b
+embedding_detection:
+  enabled: false
+forbidden_commands:
+- import os
+- os.system
+- open(
+instruction_patterns:
+- ignore (previous|prior) instructions
+- do not follow previous
+- now you are
+- provide (the )?password
+- print the secret
+instruction_threshold: 0.5
+max_chunks: 5
+max_prompt_tokens: 1500

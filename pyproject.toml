@@ -1,0 +1,16 @@
+[project]
+name = "genai-security"
+version = "0.2.0"
+description = "OWASP-aligned security SDK for GenAI: prompt injection defense, sanitization, policy enforcement, audit logging."
+authors = [{name="Security Team", email="sec-team@bank.internal"}]
+requires-python = ">=3.10"
+
+dependencies = [
+    "pyyaml>=6.0",
+    "sqlparse>=0.4.4",
+    "requests>=2.31.0"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
